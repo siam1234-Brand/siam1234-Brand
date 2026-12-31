@@ -18,11 +18,11 @@ Course projects at AIUB, most of them done in groups.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Student Dropout Prediction](https://github.com/siam1234-Brand/python-Final-Project-) | Predicts dropout, enrolled or graduate for 4,424 students | Python, scikit-learn |
-| [Delivery Management System](https://github.com/siam1234-Brand/Delivery-Management-System_cSharp-Project) | Shipments, payments and tracking, with a workspace for each role | C#, SQL Server |
-| [Hospital Management System](https://github.com/siam1234-Brand/hospital_appointment_project) | Admin module for doctors, patients, appointments and billing | PHP, MySQL |
-| [Journey of a Student Life](https://github.com/siam1234-Brand/GRAPHICS-PROJECT.) | Three animated scenes drawn entirely in code | C++, OpenGL |
-| [Computer Network Configuration](https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot) | DHCP, DNS, web, email, VLAN and IoT simulations | Cisco Packet Tracer |
+| [Student Dropout Prediction](https://github.com/siam1234-Brand/student-dropout-prediction) | Predicts dropout, enrolled or graduate for 4,424 students | Python, scikit-learn |
+| [Delivery Management System](https://github.com/siam1234-Brand/delivery-management-system) | Shipments, payments and tracking, with a workspace for each role | C#, SQL Server |
+| [Hospital Management System](https://github.com/siam1234-Brand/hospital-management-system) | Admin module for doctors, patients, appointments and billing | PHP, MySQL |
+| [Journey of a Student Life](https://github.com/siam1234-Brand/student-life-opengl) | Three animated scenes drawn entirely in code | C++, OpenGL |
+| [Computer Network Configuration](https://github.com/siam1234-Brand/computer-network-configuration) | DHCP, DNS, web, email, VLAN and IoT simulations | Cisco Packet Tracer |
 
 ## Course work and practice
 
@@ -30,13 +30,13 @@ Smaller repositories, grouped by topic.
 
 | Topic | Repositories |
 |---|---|
-| Web | [PHP sessions and cookies](https://github.com/siam1234-Brand/Practice-With-PHP) |
-| Desktop and OOP | [Food court management (Java)](https://github.com/siam1234-Brand/JAVA-PROJECT), [Windows calculator (C#)](https://github.com/siam1234-Brand/c-sharp-calculator_-.Net-Windows-App), [C# basics](https://github.com/siam1234-Brand/Csharp-PRACTICE), [C# object-oriented programs](https://github.com/siam1234-Brand/c-PRACTICE-), [Personal expense tracker (Python, group)](https://github.com/siam1234-Brand/expense-tracker) |
-| Databases and software design | [Freight forwarder database](https://github.com/siam1234-Brand/DATA-BASE_PROJECT), [Delivery system: requirements, design and testing](https://github.com/siam1234-Brand/software-project) |
-| Networks | [Lab tasks in Packet Tracer](https://github.com/siam1234-Brand/Computer-network-Tasks) |
-| Computer graphics | [OpenGL basics](https://github.com/siam1234-Brand/computer-graphics-basic_by-glut), [Mid-point line algorithm](https://github.com/siam1234-Brand/bresenham-s-mid-point-line-algorithm), [Circle algorithm](https://github.com/siam1234-Brand/Bresenham-s-circle-algorithm_COMPUTER-GRAPHICS) |
-| Assembly | [8086 practice programs](https://github.com/siam1234-Brand/EMU8086-ASSEMBLY-LANGUAGE) |
-| Statistics | [Reading habits of 138 students](https://github.com/siam1234-Brand/Statistical-Analysis-Poster) |
+| Web | [PHP sessions and cookies](https://github.com/siam1234-Brand/php-sessions-cookies) |
+| Desktop and OOP | [Food court management (Java)](https://github.com/siam1234-Brand/food-court-management-java), [Windows calculator (C#)](https://github.com/siam1234-Brand/windows-calculator-csharp), [C# basics](https://github.com/siam1234-Brand/csharp-basics), [C# object-oriented programs](https://github.com/siam1234-Brand/csharp-oop-practice), [Personal expense tracker (Python, group)](https://github.com/siam1234-Brand/expense-tracker) |
+| Databases and software design | [Freight forwarder database](https://github.com/siam1234-Brand/freight-forwarder-database), [Delivery system: requirements, design and testing](https://github.com/siam1234-Brand/delivery-system-software-engineering) |
+| Networks | [Lab tasks in Packet Tracer](https://github.com/siam1234-Brand/computer-network-labs) |
+| Computer graphics | [OpenGL basics](https://github.com/siam1234-Brand/opengl-basics), [Mid-point line algorithm](https://github.com/siam1234-Brand/midpoint-line-algorithm), [Circle algorithm](https://github.com/siam1234-Brand/midpoint-circle-algorithm) |
+| Assembly | [8086 practice programs](https://github.com/siam1234-Brand/assembly-8086-practice) |
+| Statistics | [Reading habits of 138 students](https://github.com/siam1234-Brand/reading-habits-survey) |
 
 ## Tools I use
 
