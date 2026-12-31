@@ -24,6 +24,20 @@ Course projects at AIUB, most of them done in groups.
 | [Journey of a Student Life](https://github.com/siam1234-Brand/GRAPHICS-PROJECT.) | Three animated scenes drawn entirely in code | C++, OpenGL |
 | [Computer Network Configuration](https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot) | DHCP, DNS, web, email, VLAN and IoT simulations | Cisco Packet Tracer |
 
+## Course work and practice
+
+Smaller repositories, grouped by topic.
+
+| Topic | Repositories |
+|---|---|
+| Web | [PHP sessions and cookies](https://github.com/siam1234-Brand/Practice-With-PHP) |
+| Desktop and OOP | [Food court management (Java)](https://github.com/siam1234-Brand/JAVA-PROJECT), [Windows calculator (C#)](https://github.com/siam1234-Brand/c-sharp-calculator_-.Net-Windows-App), [C# basics](https://github.com/siam1234-Brand/Csharp-PRACTICE), [C# object-oriented programs](https://github.com/siam1234-Brand/c-PRACTICE-), [Personal expense tracker (Python, group)](https://github.com/siam1234-Brand/expense-tracker) |
+| Databases and software design | [Freight forwarder database](https://github.com/siam1234-Brand/DATA-BASE_PROJECT), [Delivery system: requirements, design and testing](https://github.com/siam1234-Brand/software-project) |
+| Networks | [Lab tasks in Packet Tracer](https://github.com/siam1234-Brand/Computer-network-Tasks) |
+| Computer graphics | [OpenGL basics](https://github.com/siam1234-Brand/computer-graphics-basic_by-glut), [Mid-point line algorithm](https://github.com/siam1234-Brand/bresenham-s-mid-point-line-algorithm), [Circle algorithm](https://github.com/siam1234-Brand/Bresenham-s-circle-algorithm_COMPUTER-GRAPHICS) |
+| Assembly | [8086 practice programs](https://github.com/siam1234-Brand/EMU8086-ASSEMBLY-LANGUAGE) |
+| Statistics | [Reading habits of 138 students](https://github.com/siam1234-Brand/Statistical-Analysis-Poster) |
+
 ## Tools I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
