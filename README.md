@@ -2,7 +2,7 @@
 
 I am a final-year Computer Science and Engineering student at American International University-Bangladesh (AIUB) in Dhaka. I study how datasets can mislead machine learning models, and I build web and desktop applications.
 
-**I am looking for a research-based Master's position starting in Fall 2027.** More about my work is on **[my website](https://siam1234-brand.github.io/my-portfolio/)**, and you can reach me on [LinkedIn](https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380) or by [email](mailto:md.mahabuburrahmansiam@gmail.com).
+**I am open to M.Sc. research opportunities (2027) and software or ML roles.** More about my work is on **[my website](https://siam1234-brand.github.io/my-portfolio/)**, and you can reach me on [LinkedIn](https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380) or by [email](mailto:md.mahabuburrahmansiam@gmail.com).
 
 ## Research
 
