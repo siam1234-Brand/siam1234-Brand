@@ -10,7 +10,7 @@ I am a final-year Computer Science and Engineering student at American Internati
 First author, ICCIT 2026. A score that shows how much of a phishing dataset simple rules can solve.
 
 **[Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation](https://github.com/siam1234-Brand/TBIMS-MACHINE)**<br>
-Second author, IEEE CSDE 2026. **Outstanding Paper Award.** Survival analysis that separates recovery from discharge timing.
+Second author, IEEE CSDE 2026. **[Outstanding Paper Award](https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026).** Survival analysis that separates recovery from discharge timing.
 
 ## Projects
 
